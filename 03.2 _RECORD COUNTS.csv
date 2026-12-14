@@ -1,0 +1,8 @@
+Table_name,Total_Record
+banks,6
+customers,60
+merchants,8
+orders,82
+payment_failures,9
+returns_refunds,10
+upi_transactions,62

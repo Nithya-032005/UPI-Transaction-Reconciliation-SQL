@@ -1,0 +1,61 @@
+customer_id,customer_name,Customer_number,Address,Pincode,city,Region_type
+101,"Aadhitiyan B",9876543210,"14 Perumal Kovil Street, Alangudi",612801,Thiruvarur,Rural
+102,"Nithyasri R",9845123456,"482 Perumal Kovil Street, Melaulur",614904,Thanjavur,Rural
+103,"Surya R",9884556688,"63 Velachery Main Rd, Velachery",600042,Chennai,Metro
+104,"Nivetha S",9841110011,"11 Mount Road, Thousand Lights",600006,Chennai,Metro
+105,"Ajith M",9840110016,"88 Lattice Bridge Rd, Adyar",600020,Chennai,Metro
+106,"Deepika L",9443110021,"27 Usman Road, T Nagar",600017,Chennai,Metro
+107,"Bharath V",9841220031,"5 East Mada St, Mylapore",600004,Chennai,Metro
+108,"Aishwarya R",9840220036,"19 Race Course Rd, Guindy",600032,Chennai,Metro
+109,"Vasanth L",9443220041,"72 GST Road, Tambaram West",600045,Chennai,Metro
+110,"Shruti N",9841330046,"40 Radha Nagar, Chromepet",600044,Chennai,Metro
+111,"Ashwin R",9840330051,"17 Anna Salai, Nandanam",600035,Chennai,Metro
+112,"Balaji K",9443330056,"53 Paper Mills Rd, Perambur",600011,Chennai,Metro
+113,"Aravind M",9789012345,"8 Avinashi Road, Peelamedu",641004,Coimbatore,Metro
+114,"Meena L",9790223355,"56 Race Course Road, Town Hall",641018,Coimbatore,Metro
+115,"Dinesh K",9750778811,"9 Cross Cut Road, Gandhipuram",641012,Coimbatore,Metro
+116,"Santhosh D",9629110018,"62 DB Road, RS Puram",641002,Coimbatore,Metro
+117,"Monika R",9600110023,"19 Sathy Road, Saravanampatti",641035,Coimbatore,Metro
+118,"Prakash N",9677220033,"44 Trichy Road, Singanallur",641005,Coimbatore,Metro
+119,"Lokesh M",9629330053,"12 NSR Road, Saibaba Colony",641011,Coimbatore,Metro
+120,"Sudhakar N",9600330058,"39 Pollachi Main Rd, Ukkadam",641001,Coimbatore,Metro
+121,"Divya R",9845123457,"22 Medical College Rd, Membalam",613004,Thanjavur,Semi-Urban
+122,"Harish V",9840112244,"7 South Main Street, Old Bus Stand",613001,Thanjavur,Semi-Urban
+123,"Keerthana B",9443667799,"18 North Main St, Karanthai",613002,Thanjavur,Semi-Urban
+124,"Gayathri S",9789220032,"28 West Main Street, Fort",613009,Thanjavur,Semi-Urban
+125,"Abirami S",9750220042,"9 Arulananda Nagar, 4th Cross",613007,Thanjavur,Semi-Urban
+126,"Priya S",9790330052,"49 East Main Street, Manojiappa",613001,Thanjavur,Semi-Urban
+127,"Sneha K",9677889900,"45 Gandhi Road, Tallakulam",625002,Madurai,Semi-Urban
+128,"Praveen T",9629334466,"12 KK Nagar, Anna Nagar",625020,Madurai,Semi-Urban
+129,"Lavanya M",9600889922,"41 Bypass Road, Kalavasal",625016,Madurai,Semi-Urban
+130,"Revathi N",9500110019,"15 Albert Victor Bridge Rd, Goripalayam",625002,Madurai,Semi-Urban
+131,"Janani K",9566220034,"16 Lake Area, Mattuthavani",625007,Madurai,Semi-Urban
+132,"Madhumitha M",9597220044,"58 North Veli St, Simmakkal",625001,Madurai,Semi-Urban
+133,"Sowmya T",9500330054,"64 Palace Rd, Thiruparankundram",625005,Madurai,Semi-Urban
+134,"Vignesh P",9566112233,"19 Ammamandapam Rd, Srirangam",620006,Trichy,Semi-Urban
+135,"Ananya D",9500445577,"29 Thillai Nagar Main Rd",620018,Trichy,Semi-Urban
+136,"Raghul S",9597990033,"25 Williams Road, Cantonment",620001,Trichy,Semi-Urban
+137,"Pranav B",9884110020,"73 Salai Road, Woraiyur",620003,Trichy,Semi-Urban
+138,"Pavithra M",9842110025,"10 Sundar Nagar, KK Nagar",620021,Trichy,Semi-Urban
+139,"Sindhu B",9884220040,"14 Bharathidasan Salai, Tennur",620017,Trichy,Semi-Urban
+140,"Tarun S",9842330060,"47 Madurai Main Rd, Crawford Colony",620012,Trichy,Semi-Urban
+141,"Karthik S",9876543211,"14 Nehru Street, Alwarpet",600018,Chennai,Metro
+142,"Pooja N",9444556677,"31 Park Avenue, Anna Nagar",600040,Chennai,Metro
+143,"Manoj K",9789110012,"54 Big Bazaar St, Orathanadu Village",614625,Thanjavur,Rural
+144,"Bhavana T",9790110017,"4 New Bus Stand Rd, Ammapettai Village",614401,Thanjavur,Rural
+145,"Muthu V",9790220037,"61 Pattukkottai Rd, Madukkur Village",614903,Thanjavur,Rural
+146,"Keerthi L",9750330057,"8 Pudukkottai Rd, Sengipatti Village",613402,Thanjavur,Rural
+147,"Swathi P",9677110013,"17 Pollachi Rd, Kinathukadavu Village",642109,Coimbatore,Rural
+148,"Nandhini D",9629220038,"23 Avinashi Rd, Annur Village",641653,Coimbatore,Rural
+149,"Sathish K",9600220043,"30 Sathy Rd, Kovilpalayam Village",641107,Coimbatore,Rural
+150,"Varsha P",9677330048,"81 Trichy Rd, Sulur Village",641402,Coimbatore,Rural
+151,"Gokul R",9566110014,"38 Theni Road, Usilampatti Village",625532,Madurai,Rural
+152,"Saravana K",9597110024,"46 Dindigul Rd, Vadipatti Village",625218,Madurai,Rural
+153,"Hariharan T",9500220039,"37 Sivaganga Rd, Melur Village",625106,Madurai,Rural
+154,"Naveen K",9566330049,"22 South St, Sholavandan Village",625214,Madurai,Rural
+155,"Ramya V",9597330059,"15 Alagar Kovil Rd, Alanganallur Village",625501,Madurai,Rural
+156,"Harini V",9444110015,"21 Main Street, Lalgudi Village",621601,Trichy,Rural
+157,"Yuvaraj P",9444220035,"52 Cauvery Bank Rd, Musiri Village",621211,Trichy,Rural
+158,"Karthikeyan R",9842220045,"26 Agraharam St, Manapparai Village",621306,Trichy,Rural
+159,"Roshni D",9444330050,"35 Main Rd, Thuraiyur Village",621010,Trichy,Rural
+160,"Dharani B",9884330055,"29 Bypass Rd, Samayapuram Village",621112,Trichy,Rural
