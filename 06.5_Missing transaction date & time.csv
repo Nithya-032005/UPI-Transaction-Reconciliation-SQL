@@ -1,0 +1,4 @@
+Trans_id,order_id,bank_id,Trans_Date,Trans_time,Payment_mode,Amount,Trans_status,Customer_id,Merchant_id
+5009,1014,1,2026-09-13,NULL,"Google Pay",380.00,Success,151,204
+5022,1035,1,2026-09-11,NULL,PhonePe,590.00,Pending,130,204
+5056,1075,4,2026-09-26,NULL,"Google Pay",2599.00,Pending,141,207
