@@ -1,0 +1,3 @@
+failure_id,trans_id,failure_reason,retry_count,logged_at
+9003,5005,"Insufficient balance",0,NULL
+9007,5024,"Session expired by PSP",1,NULL

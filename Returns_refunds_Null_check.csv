@@ -1,0 +1,7 @@
+refund_id,order_id,trans_id,return_reason,refund_amount,refund_status,refund_date
+7001,1004,NULL,"Wrong item delivered",649.00,Pending,NULL
+7003,1007,NULL,"Size mismatch",1499.00,Processed,2026-09-08
+7004,1015,NULL,NULL,2299.00,Processed,2026-09-17
+7006,1038,NULL,"Product not as described",849.00,Pending,NULL
+7007,1044,NULL,"Customer cancelled order",520.00,Processed,2026-09-21
+7010,1064,NULL,NULL,2299.00,Pending,NULL
