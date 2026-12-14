@@ -1,0 +1,10 @@
+failure_id,trans_id,failure_reason,retry_count,logged_at
+9001,5001,"Bank server timeout",1,"2026-09-02 10:14:25"
+9002,5004,"UPI PIN incorrect",1,"2026-09-22 09:28:15"
+9003,5005,"Insufficient balance",0,NULL
+9004,5006,"Issuer bank switch down",1,"2026-09-06 17:58:46"
+9005,5010,"Daily UPI limit exceeded",1,"2026-09-16 16:28:05"
+9006,5016,"Network gateway error",1,"2026-09-03 15:13:56"
+9007,5024,"Session expired by PSP",1,NULL
+9008,5040,"Beneficiary bank unavailable",1,"2026-09-09 14:23:16"
+9009,5042,"Transaction declined by bank",0,"2026-09-10 10:05:08"

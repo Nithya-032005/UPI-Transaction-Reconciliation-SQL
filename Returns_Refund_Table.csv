@@ -1,0 +1,11 @@
+refund_id,order_id,trans_id,return_reason,refund_amount,refund_status,refund_date
+7001,1004,NULL,"Wrong item delivered",649.00,Pending,NULL
+7002,1005,5005,"Order cancelled before dispatch",799.00,Failed,NULL
+7003,1007,NULL,"Size mismatch",1499.00,Processed,2026-09-08
+7004,1015,NULL,NULL,2299.00,Processed,2026-09-17
+7005,1030,5019,"Damaged packaging",949.00,Processed,2026-09-09
+7006,1038,NULL,"Product not as described",849.00,Pending,NULL
+7007,1044,NULL,"Customer cancelled order",520.00,Processed,2026-09-21
+7008,1053,5036,"Quality issue",7999.00,Processed,2026-09-08
+7009,1059,5042,"Payment stuck / order cancelled",0.00,Failed,NULL
+7010,1064,NULL,NULL,2299.00,Pending,NULL
