@@ -1,0 +1,10 @@
+failure_reason,Total_Failed_Transactions,Total_Failed_Amount,Affected_Customers,Failure_Percentage,Failure_Rank
+"Bank server timeout",1,2499.00,1,11.11,1
+"Beneficiary bank unavailable",1,15999.00,1,11.11,1
+"Daily UPI limit exceeded",1,3299.00,1,11.11,1
+"Insufficient balance",1,799.00,1,11.11,1
+"Issuer bank switch down",1,4599.00,1,11.11,1
+"Network gateway error",1,4999.00,1,11.11,1
+"Session expired by PSP",1,3999.00,1,11.11,1
+"Transaction declined by bank",1,1699.00,1,11.11,1
+"UPI PIN incorrect",1,799.00,1,11.11,1

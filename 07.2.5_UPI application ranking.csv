@@ -1,0 +1,7 @@
+Payment_mode,Total_Transactions,Failed_transactions,successful_transactions,Pending_transactions,Success_Rate,App_rank
+unknown,3,0,3,0,100.00,1
+Paytm,5,1,4,0,80.00,2
+"Google Pay",19,3,15,1,78.95,3
+CRED,13,1,10,2,76.92,4
+PhonePe,20,3,14,3,70.00,5
+BHIM,2,1,1,0,50.00,6

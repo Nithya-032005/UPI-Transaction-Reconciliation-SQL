@@ -1,0 +1,4 @@
+Refund_Status,Total_Refunds,Refund_Rate,Refund_Rank
+Processed,5,50.00,1
+Pending,3,30.00,2
+Failed,2,20.00,3

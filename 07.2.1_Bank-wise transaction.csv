@@ -1,0 +1,8 @@
+bank_name,Total_Transactions,Failed_transactions,successful_transactions,Pending_transactions,Success_Rate,Bank_rank
+"Kotak Mahindra Bank",6,0,6,0,100.00,1
+"ICICI Bank",13,0,12,1,92.31,2
+"HDFC Bank",19,1,17,1,89.47,3
+"Canara bank",3,1,2,0,66.67,4
+"Axis Bank",8,2,5,1,62.50,5
+"State Bank of India",9,4,4,1,44.44,6
+NULL,4,1,1,2,25.00,7

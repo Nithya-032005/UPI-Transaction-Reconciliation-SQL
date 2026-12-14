@@ -1,0 +1,4 @@
+Region_type,Total_Customers,Customers_Requested_Refund,Total_Refund_Requests,Refund_Customer_Rate,Region_Rank
+Metro,20,3,3,15.00,1
+Rural,20,3,4,15.00,1
+Semi-Urban,20,3,3,15.00,1

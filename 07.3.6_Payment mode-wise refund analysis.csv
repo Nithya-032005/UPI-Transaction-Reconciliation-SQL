@@ -1,0 +1,7 @@
+Payment_mode,Trans_Payment_mode,Total_transactions,Total_refund_request,Successful_Transactions,Total_Refund_Amount,Refund_rate,Payment_Mode_Rank
+"Google Pay","Google Pay",19,3,15,1748.00,20.00,1
+CRED,CRED,13,1,10,7999.00,10.00,2
+PhonePe,PhonePe,20,0,14,0.00,0.00,3
+NULL,Unknown,3,0,3,0.00,0.00,3
+Paytm,Paytm,5,0,4,0.00,0.00,3
+BHIM,BHIM,2,0,1,0.00,0.00,3

@@ -1,0 +1,11 @@
+order_id,refund_id,refund_status,Processing_Days,Avg_Refund_Days
+1005,7002,Failed,NULL,NULL
+1059,7009,Failed,NULL,NULL
+1004,7001,Pending,NULL,NULL
+1038,7006,Pending,NULL,NULL
+1064,7010,Pending,NULL,NULL
+1007,7003,Processed,3,2.80
+1015,7004,Processed,3,2.80
+1030,7005,Processed,3,2.80
+1044,7007,Processed,1,2.80
+1053,7008,Processed,4,2.80
